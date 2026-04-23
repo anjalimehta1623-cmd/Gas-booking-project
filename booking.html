@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Book Gas</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, red, orange, yellow);
+    text-align: center;
+}
+
+.container {
+    width: 400px;
+    margin: auto;
+    margin-top: 60px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input, select {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background: orange;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: red;
+}
+</style>
+
+<script>
+function bookGas() {
+    var name = document.getElementById("name").value;
+
+    if (name === "") {
+        alert("Fill all details");
+    } else {
+        alert("Gas booked successfully!");
+    }
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Book Gas</h2>
+
+    <input type="text" id="name" placeholder="Name"><br>
+    <input type="text" placeholder="Gas Card Number"><br>
+    <input type="text" placeholder="Mobile Number"><br>
+    <input type="text" placeholder="Address"><br>
+    <input type="date"><br>
+
+    <select>
+        <option>Payment Method</option>
+        <option>Online</option>
+        <option>Cash on Delivery</option>
+    </select><br>
+
+    <button onclick="bookGas()">Book Gas</button>
+
+    <br><br>
+    <a href="u.html">⬅ Back to Home</a>
+</div>
+
+</body>
+</html>
